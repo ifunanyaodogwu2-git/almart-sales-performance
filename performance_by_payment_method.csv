@@ -1,0 +1,4 @@
+Payment Method,orders,units,revenue,cost,profit,average_rating,profit_margin_pct,revenue_share_pct
+Card,5458,7920,951140000,667931000,283209000,3.86,29.78,55.28
+Bank Transfer,3051,4405,515036000,359384000,155652000,3.85,30.22,29.94
+Cash on Delivery,1491,2152,254324000,178284000,76040000,3.88,29.90,14.78

@@ -1,0 +1,4 @@
+Category,orders,units,revenue,cost,profit,average_rating,profit_margin_pct,revenue_share_pct
+Electronics,3360,4499,1121267000,787464000,333803000,3.89,29.77,65.17
+Home Appliances,3279,3839,444428000,309828000,134600000,3.84,30.29,25.83
+Fashion,3361,6139,154805000,108307000,46498000,3.85,30.04,9.00
